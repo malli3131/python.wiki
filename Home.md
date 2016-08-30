@@ -9,3 +9,5 @@ Welcome to the python wiki!
 * Python interpreter and extensive standard library are available in source and binary.
 * Python runs on many platforms.
 * Python has numerous third-party modules, programs and tools.
+* Python interpreter is easily extendable with new functions and data types implemented in C/C++ and other languages which are callable from C.
+* Python is also suitable as an extension language for customizable applications
